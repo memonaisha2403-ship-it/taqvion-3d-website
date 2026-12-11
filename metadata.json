@@ -1,0 +1,6 @@
+{
+  "name": "TAQVION — AI & Technology Agency",
+  "description": "TAQVION builds intelligent software, AI-powered systems, business automation, and flagship digital products including TAQVION ERP, HMS, Billing, and Cricket Auction.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
